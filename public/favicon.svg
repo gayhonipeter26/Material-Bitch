@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8e7b9" />
+      <stop offset="40%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#8a6e2f" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="black" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <g transform="translate(50, 60)" text-anchor="middle" filter="url(#shadow)">
+    <!-- The Structural M -->
+    <text x="-18" y="20" font-family="'Times New Roman', serif" font-weight="bold" font-size="80" fill="url(#gold)">M</text>
+    
+    <!-- The Calligraphic B -->
+    <text x="22" y="20" font-family="'Brush Script MT', 'Apple Chancery', 'Segoe Script', cursive" font-size="85" fill="url(#gold)">B</text>
+    
+    <!-- Subtle Interlock Stroke -->
+    <text x="22" y="20" font-family="'Brush Script MT', 'Apple Chancery', 'Segoe Script', cursive" font-size="85" fill="none" stroke="#2a2a2a" stroke-width="1.5" opacity="0.8">B</text>
+  </g>
+</svg>

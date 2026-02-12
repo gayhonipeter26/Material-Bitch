@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@100;200;300;400;500;600&family=Mrs+Saint+Delafield&display=swap');
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-bright: var(--primary-bright);
+  --color-primary-dark: var(--primary-dark);
+  --color-bg-dark: var(--bg-dark);
+  --color-bg-accent: var(--bg-accent);
+  --color-bg-card: var(--bg-card);
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Outfit", sans-serif;
+  --font-signature: "Mrs Saint Delafield", cursive;
+}
+
+:root {
+  --primary: #d4af37;
+  --primary-bright: #f1d279;
+  --primary-dark: #8e6d13;
+  --bg-dark: #070707;
+  --bg-accent: #0f0f0f;
+  --bg-card: #141414;
+  --text-light: #ffffff;
+  --text-muted: #888888;
+  --glass: rgba(10, 10, 10, 0.85);
+  --border: rgba(212, 175, 55, 0.15);
+  --transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Core Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-dark);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand-font {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+/* Scroll Animation Utilities */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Premium Button Style (Global Utility) */
+.btn {
+  display: inline-block;
+  padding: 22px 55px;
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+  transition: var(--transition);
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--primary);
+  transition: var(--transition);
+  z-index: -1;
+}
+
+.btn:hover {
+  color: #000;
+}
+
+.btn:hover::before {
+  width: 100%;
+}
